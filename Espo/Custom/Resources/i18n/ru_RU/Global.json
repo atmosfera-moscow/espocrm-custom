@@ -1,0 +1,30 @@
+{
+    "scopeNames": {
+        "AtmoEmployee": "Атмо Вожатый",
+        "AtmoPerepis": "Атмо Перепись",
+        "ShvaOrganizers": "ШВА24 Организаторы",
+        "ShvaParticipants": "ШВА24 Участник",
+        "ShvaScroingConfig": "ШВА24 Рейтинг конфиг",
+        "ShvaScroingMedal": "ШВА24 Рейтинг медаль",
+        "ShvaTeam": "ШВА24 Команда",
+        "ShvaGuest": "ШВА24 Гости",
+        "CShva25ShoParticipants": "ШО25 Участник",
+        "CSHVA25Participants": "ШВА25 Участник",
+        "CShva25Team": "ШВА25 Команда"
+    },
+    "scopeNamesPlural": {
+        "AtmoEmployee": "Атмо Вожатые",
+        "AtmoPerepis": "Атмо Перепись",
+        "ShvaGuest": "ШВА24 Гости",
+        "ShvaOrganizers": "ШВА24 Организаторы",
+        "ShvaParticipants": "ШВА24 Участники",
+        "ShvaScroingConfig": "ШВА24 Рейтинг конфиг",
+        "ShvaScroingMedal": "ШВА24 Рейтинг медали",
+        "ShvaTeam": "ШВА24 Команды",
+        "CShva25ShoParticipants": "ШО25 Участники",
+        "CSHVA25Participants": "ШВА25 Участники",
+        "CShva25Team": "ШВА25 Команды",
+        "CShva25ScroingConfig": "ШВА25 Рейтинг конфиг",
+        "CCSHVA26Participants": "ШВА26 Участники"
+    }
+}

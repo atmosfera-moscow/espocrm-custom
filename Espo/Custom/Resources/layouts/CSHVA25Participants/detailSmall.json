@@ -1,0 +1,122 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "eduFormat"
+                }
+            ],
+            [
+                {
+                    "name": "vkFirstName"
+                },
+                {
+                    "name": "vkLastName"
+                }
+            ],
+            [
+                {
+                    "name": "phoneNumberFormatted"
+                }
+            ],
+            [
+                {
+                    "name": "vkLink"
+                },
+                {
+                    "name": "vkPM"
+                },
+                {
+                    "name": "vkPMFromGroup"
+                }
+            ],
+            [
+                {
+                    "name": "leadingWho"
+                }
+            ],
+            [
+                {
+                    "name": "regDate"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": ""
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "newCharacteristics"
+                }
+            ],
+            [
+                {
+                    "name": "characteristicsLeader"
+                }
+            ],
+            [
+                {
+                    "name": "childLeader"
+                }
+            ],
+            [
+                {
+                    "name": "vneurochSkills"
+                }
+            ],
+            [
+                {
+                    "name": "whyAtmo"
+                }
+            ],
+            [
+                {
+                    "name": "howMuch"
+                }
+            ],
+            [
+                {
+                    "name": "expectations"
+                }
+            ],
+            [
+                {
+                    "name": "whyLeader"
+                }
+            ],
+            [
+                {
+                    "name": "whereAtmo"
+                }
+            ],
+            [
+                {
+                    "name": "campSkills"
+                }
+            ],
+            [
+                {
+                    "name": "future"
+                }
+            ],
+            [
+                {
+                    "name": "beLeader"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "О человеке"
+    }
+]

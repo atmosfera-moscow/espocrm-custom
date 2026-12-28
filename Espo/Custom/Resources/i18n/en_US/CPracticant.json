@@ -1,0 +1,18 @@
+{
+    "fields": {
+        "fullName": "ФИО",
+        "vKURL": "ВК ссылка",
+        "dateOfBirth": "Дата рождения",
+        "camp": "Лагерь",
+        "year": "Год"
+    },
+    "links": [],
+    "labels": {
+        "Create CPracticant": "Create Практикант"
+    },
+    "options": {
+        "year": {
+            "2026": "2026"
+        }
+    }
+}

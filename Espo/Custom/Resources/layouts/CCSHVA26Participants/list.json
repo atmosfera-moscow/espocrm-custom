@@ -1,0 +1,60 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "eduFormat"
+    },
+    {
+        "name": "badge"
+    },
+    {
+        "name": "vkSex"
+    },
+    {
+        "name": "lastName"
+    },
+    {
+        "name": "firstName"
+    },
+    {
+        "name": "surName"
+    },
+    {
+        "name": "totalScore"
+    },
+    {
+        "name": "totalScoreMulct"
+    },
+    {
+        "name": "region"
+    },
+    {
+        "name": "nationality"
+    },
+    {
+        "name": "excluded"
+    },
+    {
+        "name": "eduPlace"
+    },
+    {
+        "name": "dateBirthDay"
+    },
+    {
+        "name": "shvaTeamWeek1"
+    },
+    {
+        "name": "shvaTeamWeek4"
+    },
+    {
+        "name": "shvaTeamWeek7"
+    },
+    {
+        "name": "shvaTeamWeek9"
+    },
+    {
+        "name": "test1"
+    }
+]

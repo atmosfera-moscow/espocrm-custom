@@ -1,0 +1,39 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "label": "Имя (name)"
+    },
+    {
+        "name": "userName",
+        "width": 20,
+        "label": "Имя пользователя"
+    },
+    {
+        "name": "vkID",
+        "label": "ВК ID"
+    },
+    {
+        "name": "title",
+        "width": 18,
+        "label": "Должность"
+    },
+    {
+        "name": "emailAddress",
+        "width": 20,
+        "label": "Эл. почта"
+    },
+    {
+        "name": "isActive",
+        "width": 10,
+        "label": "Активен"
+    },
+    {
+        "name": "roles",
+        "notSortable": true
+    },
+    {
+        "name": "teams",
+        "notSortable": true
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "eduFormat"
+                }
+            ],
+            [
+                {
+                    "name": "vkFirstName"
+                },
+                {
+                    "name": "vkLastName"
+                }
+            ],
+            [
+                {
+                    "name": "phoneNumberFormatted"
+                }
+            ],
+            [
+                {
+                    "name": "vkLink"
+                },
+                {
+                    "name": "vkPM"
+                },
+                {
+                    "name": "vkPMFromGroup"
+                }
+            ],
+            [
+                {
+                    "name": "leadingWho"
+                }
+            ],
+            [
+                {
+                    "name": "regDate"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": ""
+    }
+]

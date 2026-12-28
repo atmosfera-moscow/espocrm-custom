@@ -1,0 +1,165 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "shvaYear"
+                }
+            ],
+            [
+                {
+                    "name": "dateBirthDay"
+                },
+                {
+                    "name": "sum"
+                }
+            ],
+            [
+                {
+                    "name": "vkLink"
+                },
+                {
+                    "name": "tgLink"
+                },
+                {
+                    "name": "tgNickname"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": "Overview"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "lesson1Attendance"
+                },
+                {
+                    "name": "late"
+                }
+            ],
+            [
+                {
+                    "name": "win1"
+                },
+                {
+                    "name": "active1"
+                }
+            ],
+            [
+                {
+                    "name": "skills"
+                },
+                {
+                    "name": "penalty1"
+                },
+                {
+                    "name": "add1"
+                }
+            ],
+            [
+                {
+                    "name": "lesson1Feedback"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": false,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Занятие 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "lesson2Attendance"
+                },
+                {
+                    "name": "late2"
+                }
+            ],
+            [
+                {
+                    "name": "win2"
+                },
+                {
+                    "name": "active2"
+                }
+            ],
+            [
+                {
+                    "name": "skills2"
+                },
+                {
+                    "name": "penalty2"
+                },
+                {
+                    "name": "add2"
+                }
+            ],
+            [
+                {
+                    "name": "lesson2Feedback"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": false,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Занятие 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "lesson3Attendance"
+                },
+                {
+                    "name": "lesson2Late"
+                }
+            ],
+            [
+                {
+                    "name": "win3"
+                },
+                {
+                    "name": "active3"
+                }
+            ],
+            [
+                {
+                    "name": "skills3"
+                },
+                {
+                    "name": "penalty3"
+                },
+                {
+                    "name": "add3"
+                }
+            ],
+            [
+                {
+                    "name": "lesson3Feedback"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Занятие 3"
+    }
+]

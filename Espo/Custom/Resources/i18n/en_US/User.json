@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "vkID": "ВК ID",
+        "cShvaParticipantses": "Shva Participantses",
+        "cSHVA25Participantses": "Участники ШВА25",
+        "cCsHVA25Participantses": "SHVA25Participantses"
+    },
+    "links": {
+        "cShvaParticipantses": "Shva Participantses",
+        "cSHVA25Participantses": "Участники ШВА25",
+        "cCsHVA25Participantses": "SHVA25Participantses"
+    }
+}

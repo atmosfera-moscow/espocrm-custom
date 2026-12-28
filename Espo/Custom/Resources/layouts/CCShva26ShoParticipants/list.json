@@ -1,0 +1,28 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "sum"
+    },
+    {
+        "name": "dateBirthDay"
+    },
+    {
+        "name": "shvaYear"
+    },
+    {
+        "name": "vkLink"
+    },
+    {
+        "name": "tgNickname"
+    },
+    {
+        "name": "tracksRaw"
+    },
+    {
+        "name": "trasks",
+        "notSortable": true
+    }
+]

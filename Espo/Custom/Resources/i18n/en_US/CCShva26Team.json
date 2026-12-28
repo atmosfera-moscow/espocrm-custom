@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "shvaParticipantsesWeek4": "Н4-5 | Участники",
+        "test": "Test",
+        "shvaParticipantsesWeek7": "Н6-7 | Участники",
+        "shvaParticipantsesWeek9": "Н9 | Участники"
+    },
+    "links": {
+        "shvaParticipantsesWeek4": "Н4-5 | Участники",
+        "shvaParticipantsesWeek7": "Н6-7 | Участники",
+        "shvaParticipantsesWeek9": "Н9 | Участники"
+    },
+    "labels": {
+        "Create CCShva26Team": "Create ШВА26 Команда"
+    },
+    "options": {
+        "test": []
+    }
+}

@@ -1,0 +1,15 @@
+[
+    "teams",
+    "roles",
+    "createdAt",
+    "createdBy",
+    "vkID",
+    "emailAddress",
+    "title",
+    "type",
+    "isActive",
+    "position",
+    "portals",
+    "accounts",
+    "contact"
+]

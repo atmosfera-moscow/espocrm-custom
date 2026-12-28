@@ -1,0 +1,16 @@
+[
+    {
+        "name": "guestName",
+        "link": true,
+        "align": "left",
+        "label": "ФИО"
+    },
+    {
+        "name": "guestBirthday",
+        "label": "Дата рождения"
+    },
+    {
+        "name": "guestOrganisation",
+        "label": "ПО"
+    }
+]

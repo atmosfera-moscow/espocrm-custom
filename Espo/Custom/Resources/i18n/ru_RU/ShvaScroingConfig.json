@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create ShvaScroingConfig": "Создать ШВА24 Рейтинг конфиг"
+    },
+    "fields": {
+        "key": "Key",
+        "value": "Value"
+    }
+}

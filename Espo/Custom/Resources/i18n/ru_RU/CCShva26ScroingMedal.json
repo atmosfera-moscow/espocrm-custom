@@ -1,0 +1,29 @@
+{
+  "labels": {
+      "Create CCShva26ScroingMedal": "Создать ШВА26 Рейтинг медаль"
+  },
+  "fields": {
+      "shvaParticipantsesDynamic": "ШВА Участники dynamic",
+      "shvaParticipantsesStatic": "ШВА Участники static",
+      "disabled": "Выключена",
+      "iconSvg": "Иконка svg",
+      "lastUpdate": "Последнее обновление",
+      "limit": "Лимит",
+      "thresholdOffline": "Срез оффлайн",
+      "thresholdOnline": "Срез онлайн",
+      "titleFemale": "Подпись для девушек",
+      "titleMale": "Подпись для парней",
+      "type": "Тип",
+      "testText": "TestText"
+  },
+  "links": {
+      "shvaParticipantsesDynamic": "ШВА Участники dynamic",
+      "shvaParticipantsesStatic": "ШВА Участники static"
+  },
+  "options": {
+      "type": {
+          "static": "static",
+          "dynamic": "dynamic"
+      }
+  }
+}

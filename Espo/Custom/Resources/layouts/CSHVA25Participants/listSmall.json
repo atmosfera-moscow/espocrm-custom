@@ -1,0 +1,21 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "badge"
+    },
+    {
+        "name": "lastName"
+    },
+    {
+        "name": "firstName"
+    },
+    {
+        "name": "surName"
+    },
+    {
+        "name": "totalScore"
+    }
+]

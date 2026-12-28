@@ -1,0 +1,13 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "label": "Название"
+    },
+    {
+        "name": "key"
+    },
+    {
+        "name": "value"
+    }
+]

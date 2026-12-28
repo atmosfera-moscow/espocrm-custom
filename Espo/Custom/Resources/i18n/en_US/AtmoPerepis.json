@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "address": "Address",
+        "birthdate": "Дата рождения",
+        "vK": "ссылка на VK"
+    },
+    "links": {
+        "meetings": "Meetings",
+        "calls": "Calls",
+        "tasks": "Tasks"
+    },
+    "labels": {
+        "Create AtmoPerepis": "Создать Атмо Перепись"
+    }
+}

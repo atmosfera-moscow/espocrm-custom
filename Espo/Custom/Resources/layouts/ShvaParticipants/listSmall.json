@@ -1,0 +1,26 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "label": "Бейдж ФИ"
+    },
+    {
+        "name": "badge",
+        "label": "Бейдж"
+    },
+    {
+        "name": "phoneNumberFormatted",
+        "label": "Номер телефона"
+    },
+    {
+        "name": "totalScore"
+    },
+    {
+        "name": "dateBirthDay",
+        "label": "Дата рождения"
+    },
+    {
+        "name": "vkLink",
+        "label": "ВК Ссылка"
+    }
+]

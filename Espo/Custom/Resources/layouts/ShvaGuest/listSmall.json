@@ -1,0 +1,8 @@
+[
+    {
+        "name": "guestName",
+        "link": true,
+        "align": "left",
+        "label": "ФИО"
+    }
+]

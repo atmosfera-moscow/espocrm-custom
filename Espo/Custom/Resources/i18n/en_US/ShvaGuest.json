@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "guestDataRegistration": "Дата регистрации",
+        "guestName": "ФИО",
+        "guestOrganisation": "ПО",
+        "guestBirthday": "Дата рождения",
+        "week0Visit": "Открытие | Присутствие",
+        "week1Visit": "Занятие 1 | Присутствие",
+        "week2Visit": "Занятие 2 | Присутствие",
+        "week3Visit": "Занятие 3 | Присутствие",
+        "week4Visit": "Занятие 4 | Присутствие",
+        "week5Visit": "Занятие 5 | Присутствие",
+        "week6Visit": "Занятие 6 | Присутствие",
+        "week7Visit": "Занятие 7 | Присутствие",
+        "week8Visit": "Занятие 8 | Присутствие",
+        "week9Visit": "Занятие 9 | Присутствие"
+    },
+    "links": [],
+    "labels": {
+        "Create ShvaGuest": "Создать ШВА24 Гости"
+    }
+}

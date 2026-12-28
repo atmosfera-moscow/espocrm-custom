@@ -1,0 +1,21 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "fullName"
+    },
+    {
+        "name": "dateOfBirth"
+    },
+    {
+        "name": "year"
+    },
+    {
+        "name": "camp"
+    },
+    {
+        "name": "vKURL"
+    }
+]

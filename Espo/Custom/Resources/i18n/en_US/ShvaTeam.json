@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "shvaParticipants": "ШВА Участники",
+        "shvaTeamNumber": "Номер команды",
+        "shvaTeamFormat": "Формат обучения",
+        "shvaTeamTerm": "Занятия",
+        "countOfParticipant": "Количество участников",
+        "shvaParticipantsesWeek1": "Н1-2 | Участники",
+        "shvaParticipantsesWeek3": "Н3-5 | Участники",
+        "shvaParticipantsesWeek6": "Н6-7 | Участники",
+        "shvaParticipantsesWeek8": "Н8 | Участники",
+        "shvaParticipantsesWeek9": "Н9 | Участники"
+    },
+    "links": {
+        "shvaParticipants": "ШВА Участники",
+        "shvaParticipantsesWeek1": "Н1-2 | Участники",
+        "shvaParticipantsesWeek3": "Н3-5 | Участники",
+        "shvaParticipantsesWeek6": "Н6-7 | Участники",
+        "shvaParticipantsesWeek8": "Н8 | Участники",
+        "shvaParticipantsesWeek9": "Н9 | Участники"
+    },
+    "labels": {
+        "Create ShvaTeam": "Создать ШВА24 Команда"
+    },
+    "options": {
+        "shvaTeamFormat": {
+            "Онлайн": "Онлайн",
+            "Оффлайн": "Оффлайн"
+        }
+    }
+}

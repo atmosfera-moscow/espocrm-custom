@@ -1,0 +1,75 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "color": null,
+    "iconClass": "fas fa-users",
+    "relationshipPanels": {
+        "shvaParticipants": {
+            "layout": null
+        },
+        "shvaParticipantsesWeek1": {
+            "layout": null
+        },
+        "shvaParticipantsesWeek3": {
+            "layout": null
+        },
+        "shvaParticipantsesWeek6": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaParticipantsesWeek8": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaParticipantsesWeek9": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    },
+    "kanbanViewMode": false,
+    "dynamicLogic": {
+        "fields": {
+            "shvaParticipantsesWeek3": {
+                "visible": {
+                    "conditionGroup": [
+                        {
+                            "type": "isNotEmpty",
+                            "attribute": "shvaParticipantsesWeek3Ids",
+                            "data": {
+                                "field": "shvaParticipantsesWeek3"
+                            }
+                        }
+                    ]
+                }
+            },
+            "shvaParticipants": {
+                "visible": {
+                    "conditionGroup": [
+                        {
+                            "type": "isNotEmpty",
+                            "attribute": "shvaParticipantsIds",
+                            "data": {
+                                "field": "shvaParticipants"
+                            }
+                        }
+                    ]
+                }
+            },
+            "shvaParticipantsesWeek1": {
+                "visible": {
+                    "conditionGroup": [
+                        {
+                            "type": "isNotEmpty",
+                            "attribute": "shvaParticipantsesWeek1Ids",
+                            "data": {
+                                "field": "shvaParticipantsesWeek1"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

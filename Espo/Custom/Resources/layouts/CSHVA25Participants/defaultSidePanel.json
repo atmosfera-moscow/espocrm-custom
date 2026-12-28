@@ -1,0 +1,74 @@
+[
+    {
+        "name": ":assignedUser"
+    },
+    {
+        "name": "vkPM"
+    },
+    {
+        "name": "teams"
+    },
+    {
+        "name": "week0CreativeScore"
+    },
+    {
+        "name": "week0creativeDone"
+    },
+    {
+        "name": "isEthical"
+    },
+    {
+        "name": "excluded"
+    },
+    {
+        "name": "exclutedReason"
+    },
+    {
+        "name": "week6OptVisit1"
+    },
+    {
+        "name": "week6OptVisit2"
+    },
+    {
+        "name": "week6Visit"
+    },
+    {
+        "name": "week6Late"
+    },
+    {
+        "name": "week7OptVisit1"
+    },
+    {
+        "name": "week7OptVisit2"
+    },
+    {
+        "name": "week7Visit"
+    },
+    {
+        "name": "week7Late"
+    },
+    {
+        "name": "week8OptVisit1"
+    },
+    {
+        "name": "week8OptVisit2"
+    },
+    {
+        "name": "week8Visit"
+    },
+    {
+        "name": "week8Late"
+    },
+    {
+        "name": "week9OptVisit1"
+    },
+    {
+        "name": "week9OptVisit2"
+    },
+    {
+        "name": "week9Visit"
+    },
+    {
+        "name": "week9Late"
+    }
+]

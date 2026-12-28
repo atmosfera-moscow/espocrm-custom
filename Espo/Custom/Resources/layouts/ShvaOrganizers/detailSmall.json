@@ -1,0 +1,24 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "orgSurname"
+                },
+                {
+                    "name": "orgName"
+                },
+                {
+                    "name": "orgPatronymic"
+                }
+            ],
+            [
+                {
+                    "name": "orgBirthday"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": ""
+    }
+]

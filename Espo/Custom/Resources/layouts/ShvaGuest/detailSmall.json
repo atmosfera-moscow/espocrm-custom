@@ -1,0 +1,23 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "guestName"
+                }
+            ],
+            [
+                {
+                    "name": "guestBirthday"
+                }
+            ],
+            [
+                {
+                    "name": "guestOrganisation"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": ""
+    }
+]

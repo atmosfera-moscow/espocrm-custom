@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "orgName": "Имя",
+        "orgSurname": "Фамилия",
+        "orgPatronymic": "Отчество",
+        "orgBirthday": "Дата рождения",
+        "week1Visit": "Занятие 1 | Присутствие",
+        "week0Visit": "Открытие | Присутствие",
+        "email": "Почта"
+    },
+    "links": [],
+    "labels": {
+        "Create ShvaOrganizers": "Создать ШВА24 Организаторы"
+    }
+}

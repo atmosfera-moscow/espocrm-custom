@@ -1,0 +1,26 @@
+[
+    {
+        "name": "firstName"
+    },
+    {
+        "name": "lastName"
+    },
+    {
+        "name": "middleName"
+    },
+    {
+        "name": "birthdate"
+    },
+    {
+        "name": "emailAddress"
+    },
+    {
+        "name": "phoneNumber"
+    },
+    {
+        "name": "vK"
+    },
+    {
+        "name": "vk"
+    }
+]

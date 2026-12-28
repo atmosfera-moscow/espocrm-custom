@@ -1,0 +1,23 @@
+[
+    {
+        "name": "name",
+        "width": 60,
+        "link": true,
+        "align": "left"
+    },
+    {
+        "name": "dateBirthDay"
+    },
+    {
+        "name": "sum"
+    },
+    {
+        "name": "tracksRaw",
+        "width": 30,
+        "align": "left"
+    },
+    {
+        "name": "trasks",
+        "notSortable": true
+    }
+]

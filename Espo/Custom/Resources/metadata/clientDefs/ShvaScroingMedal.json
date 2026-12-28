@@ -1,0 +1,45 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "iconClass": "fas fa-medal",
+    "relationshipPanels": {
+        "shvaParticipantsesDynamic": {
+            "layout": null
+        },
+        "shvaParticipantsesStatic": {
+            "layout": null
+        }
+    },
+    "dynamicLogic": {
+        "fields": {
+            "shvaParticipantsesDynamic": {
+                "invalid": null,
+                "visible": {
+                    "conditionGroup": [
+                        {
+                            "type": "equals",
+                            "attribute": "type",
+                            "value": "dynamic"
+                        }
+                    ]
+                }
+            },
+            "shvaParticipantsesStatic": {
+                "visible": {
+                    "conditionGroup": [
+                        {
+                            "type": "equals",
+                            "attribute": "type",
+                            "value": "static"
+                        }
+                    ]
+                },
+                "invalid": null
+            }
+        }
+    },
+    "kanbanViewMode": false,
+    "color": null
+}

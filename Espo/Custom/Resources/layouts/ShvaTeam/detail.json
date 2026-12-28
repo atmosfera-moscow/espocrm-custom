@@ -1,0 +1,59 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                }
+            ],
+            [
+                {
+                    "name": "shvaTeamNumber"
+                },
+                {
+                    "name": "countOfParticipant"
+                }
+            ],
+            [
+                {
+                    "name": "shvaTeamTerm"
+                },
+                {
+                    "name": "shvaTeamFormat"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesWeek1"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesWeek3"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesWeek6"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesWeek8"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesWeek9"
+                }
+            ],
+            [
+                {
+                    "name": "assignedUser"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": "Overview"
+    }
+]

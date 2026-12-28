@@ -1,0 +1,36 @@
+{
+    "relationshipPanels": {
+        "headCounselor": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaParticipantses": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "leadingWho": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "sHVA25Participantses": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "cSHVA25Participantses": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "csHVA25Participantses": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "cShva26Teams": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "cShva26Team": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    }
+}

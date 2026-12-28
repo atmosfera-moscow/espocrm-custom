@@ -1,0 +1,23 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "align": "left",
+        "label": "Название"
+    },
+    {
+        "name": "shvaTeamTerm",
+        "label": "Занятия"
+    },
+    {
+        "name": "shvaTeamNumber",
+        "label": "Номер команды"
+    },
+    {
+        "name": "countOfParticipant"
+    },
+    {
+        "name": "shvaTeamFormat",
+        "label": "Формат обучения"
+    }
+]

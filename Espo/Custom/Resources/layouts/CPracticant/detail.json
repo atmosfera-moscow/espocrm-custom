@@ -1,0 +1,29 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "fullName"
+                },
+                {
+                    "name": "dateOfBirth"
+                }
+            ],
+            [
+                {
+                    "name": "camp"
+                },
+                {
+                    "name": "year"
+                }
+            ],
+            [
+                {
+                    "name": "vKURL"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": "Overview"
+    }
+]

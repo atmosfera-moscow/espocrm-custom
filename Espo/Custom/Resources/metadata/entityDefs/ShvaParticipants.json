@@ -1,0 +1,3097 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": false,
+            "pattern": "$noBadCharacters",
+            "copyToClipboard": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "options": [],
+            "default": null
+        },
+        "description": {
+            "type": "text"
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "modifiedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "modifiedBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "assignedUser": {
+            "type": "link",
+            "required": false,
+            "view": "views/fields/assigned-user"
+        },
+        "teams": {
+            "type": "linkMultiple",
+            "view": "views/fields/teams"
+        },
+        "regDate": {
+            "notNull": false,
+            "type": "datetime",
+            "required": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "minuteStep": 30,
+            "isCustom": true
+        },
+        "vkID": {
+            "type": "int",
+            "required": true,
+            "audited": true,
+            "disableFormatting": true,
+            "isCustom": true
+        },
+        "utm1": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "utm2": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "utm3": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "vkFirstName": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "isCustom": true
+        },
+        "vkLastName": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "isCustom": true
+        },
+        "vkSex": {
+            "type": "enum",
+            "options": [
+                "Ж",
+                "M",
+                "(нет)",
+                ""
+            ],
+            "style": {
+                "Ж": null,
+                "M": null,
+                "(нет)": null,
+                "": null
+            },
+            "isCustom": true,
+            "default": "Ж"
+        },
+        "lastName": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "audited": true,
+            "isCustom": true,
+            "readOnly": false,
+            "readOnlyAfterCreate": false,
+            "inlineEditDisabled": false
+        },
+        "firstName": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "audited": true,
+            "isCustom": true,
+            "readOnly": false,
+            "readOnlyAfterCreate": false,
+            "inlineEditDisabled": false
+        },
+        "surName": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "audited": true,
+            "isCustom": true,
+            "readOnly": false,
+            "inlineEditDisabled": false
+        },
+        "dateBirthDay": {
+            "notNull": false,
+            "type": "date",
+            "required": false,
+            "audited": true,
+            "isCustom": true,
+            "inlineEditDisabled": false
+        },
+        "nationality": {
+            "type": "varchar",
+            "default": "РФ",
+            "maxLength": 150,
+            "options": [],
+            "isCustom": true,
+            "audited": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true
+        },
+        "region": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "audited": true,
+            "isCustom": true,
+            "readOnly": true,
+            "inlineEditDisabled": true,
+            "readOnlyAfterCreate": true
+        },
+        "eduPlace": {
+            "type": "varchar",
+            "maxLength": 300,
+            "options": [],
+            "copyToClipboard": true,
+            "isCustom": true,
+            "audited": true
+        },
+        "whyHere": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "isCustom": true
+        },
+        "knowAtmo": {
+            "type": "enum",
+            "options": [
+                "Да",
+                "Нет",
+                ""
+            ],
+            "style": {
+                "Да": null,
+                "Нет": null,
+                "": null
+            },
+            "isCustom": true
+        },
+        "feedback": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "isCustom": true,
+            "audited": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true
+        },
+        "eduFormat": {
+            "type": "enum",
+            "required": true,
+            "options": [
+                "Онлайн",
+                "Оффлайн",
+                "Не выставлено"
+            ],
+            "default": "Не выставлено",
+            "audited": true,
+            "style": {
+                "Онлайн": "success",
+                "Оффлайн": "primary",
+                "Не выставлено": null
+            },
+            "isCustom": true
+        },
+        "utm": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "vkLink": {
+            "type": "url",
+            "required": true,
+            "copyToClipboard": true,
+            "strip": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "default": "https://vk.com/",
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "vkPM": {
+            "type": "url",
+            "required": true,
+            "default": "https://vk.me/",
+            "copyToClipboard": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true,
+            "strip": true
+        },
+        "vkPMFromGroup": {
+            "type": "url",
+            "required": true,
+            "default": "https://vk.com/gim224129790?sel=",
+            "strip": true,
+            "copyToClipboard": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "shvaTeam": {
+            "type": "link",
+            "audited": true
+        },
+        "whoInvite": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "isCustom": true
+        },
+        "week1Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1Visit": {
+            "notNull": true,
+            "type": "bool",
+            "isCustom": true
+        },
+        "week1Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "isCustom": true,
+            "audited": true
+        },
+        "week0Visit": {
+            "notNull": true,
+            "type": "bool",
+            "isCustom": true,
+            "audited": true
+        },
+        "nameBday": {
+            "type": "varchar",
+            "required": false,
+            "maxLength": 200,
+            "options": [],
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "phoneNumber": {
+            "type": "varchar",
+            "maxLength": 11,
+            "copyToClipboard": true,
+            "options": [],
+            "isCustom": true
+        },
+        "phoneNumberFormatted": {
+            "type": "varchar",
+            "maxLength": 12,
+            "readOnly": true,
+            "readOnlyAfterCreate": false,
+            "inlineEditDisabled": false,
+            "options": [],
+            "isCustom": true,
+            "copyToClipboard": true,
+            "audited": true
+        },
+        "badge": {
+            "type": "autoincrement",
+            "autoincrement": true,
+            "unique": true,
+            "isCustom": true
+        },
+        "excluded": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week0WillVisit": {
+            "notNull": true,
+            "type": "bool",
+            "isCustom": true,
+            "audited": true
+        },
+        "week0Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "isCustom": true
+        },
+        "week1Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "readOnly": true,
+            "isCustom": true,
+            "audited": false
+        },
+        "week1Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "totalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -100,
+            "max": 1000,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week1TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -100,
+            "max": 100,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week1EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week1ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "previousShva": {
+            "type": "enum",
+            "options": [
+                "ШВА21",
+                "ШВА22",
+                "ШВА23",
+                "Нет",
+                ""
+            ],
+            "style": {
+                "ШВА21": null,
+                "ШВА22": null,
+                "ШВА23": null,
+                "Нет": null,
+                "": null
+            },
+            "default": "Нет",
+            "isCustom": true,
+            "audited": true
+        },
+        "callingAnswer": {
+            "type": "enum",
+            "options": [
+                "Звоню",
+                "Придёт на Открытие",
+                "Не придёт на Открытие, будет ходить на занятия",
+                "Не будет проходить обучение",
+                "Хочет сменить формат",
+                "Недоступен",
+                "Ещё не звонили",
+                "Позвонили второй раз, будет ходить",
+                "Позвонили второй раз, не будет ходить",
+                "Позвонили второй раз, недоступен",
+                "Написали в ВК"
+            ],
+            "style": {
+                "Звоню": "danger",
+                "Придёт на Открытие": "success",
+                "Не придёт на Открытие, будет ходить на занятия": "success",
+                "Не будет проходить обучение": "danger",
+                "Хочет сменить формат": "warning",
+                "Недоступен": "danger",
+                "Ещё не звонили": "primary",
+                "Позвонили второй раз, будет ходить": "success",
+                "Позвонили второй раз, не будет ходить": "danger",
+                "Позвонили второй раз, недоступен": "danger",
+                "Написали в ВК": "danger"
+            },
+            "default": "Ещё не звонили",
+            "isCustom": true,
+            "audited": true
+        },
+        "week1EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 20,
+            "readOnly": false,
+            "isCustom": true,
+            "audited": true
+        },
+        "week1EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 20,
+            "readOnly": false,
+            "isCustom": true,
+            "audited": true
+        },
+        "regID": {
+            "type": "int",
+            "required": false,
+            "readOnlyAfterCreate": true,
+            "readOnly": true,
+            "inlineEditDisabled": true,
+            "disableFormatting": true,
+            "isCustom": true
+        },
+        "shvaScroingMedalsDynamic": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": false,
+            "layoutMassUpdateDisabled": false,
+            "layoutListDisabled": false,
+            "noLoad": false,
+            "importDisabled": false,
+            "exportDisabled": false,
+            "customizationDisabled": false,
+            "isCustom": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true
+        },
+        "shvaScroingMedalsStatic": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": false,
+            "layoutMassUpdateDisabled": false,
+            "layoutListDisabled": false,
+            "noLoad": false,
+            "importDisabled": false,
+            "exportDisabled": false,
+            "customizationDisabled": false,
+            "isCustom": true
+        },
+        "week2Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "readOnly": true,
+            "isCustom": true,
+            "audited": true
+        },
+        "week2ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "readOnly": true,
+            "isCustom": true,
+            "audited": true
+        },
+        "week2Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 3,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week2EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 3,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week2EduTest3": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 3,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week2EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "readOnly": true,
+            "isCustom": true,
+            "audited": true
+        },
+        "week2Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "isCustom": true,
+            "audited": true
+        },
+        "week2Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "audited": true,
+            "isCustom": true,
+            "max": 3
+        },
+        "week2Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "readOnly": true,
+            "isCustom": true,
+            "audited": true
+        },
+        "week2TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "min": -100,
+            "max": 100,
+            "decimalPlaces": null,
+            "readOnly": true,
+            "isCustom": true,
+            "default": 0,
+            "audited": true
+        },
+        "week2Visit": {
+            "notNull": true,
+            "type": "bool",
+            "isCustom": true,
+            "audited": true
+        },
+        "numberOfTeam": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "isCustom": true
+        },
+        "isEthical": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week2Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "max": 0,
+            "min": -20,
+            "audited": true,
+            "isCustom": true
+        },
+        "message": {
+            "type": "varchar",
+            "maxLength": 150,
+            "options": [],
+            "isCustom": true
+        },
+        "week1OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "totalScoreEdu": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true,
+            "required": true
+        },
+        "totalScoreOpt": {
+            "notNull": false,
+            "type": "float",
+            "required": true,
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "totalScoreActivity": {
+            "notNull": false,
+            "type": "float",
+            "required": true,
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "totalScoreGames": {
+            "notNull": false,
+            "type": "float",
+            "required": true,
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "totalScoreProblems": {
+            "notNull": false,
+            "type": "float",
+            "required": true,
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "totalScoreMulct": {
+            "notNull": false,
+            "type": "float",
+            "required": true,
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "totalScoreOrg": {
+            "notNull": false,
+            "type": "float",
+            "required": true,
+            "default": 0,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true,
+            "isCustom": true
+        },
+        "exclutedReason": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "readOnlyAfterCreate": false,
+            "isCustom": true,
+            "readOnly": false,
+            "audited": true,
+            "inlineEditDisabled": false,
+            "default": null
+        },
+        "totalScorePractice": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaTeamWeek1": {
+            "type": "link",
+            "readOnly": true
+        },
+        "shvaTeamWeek3": {
+            "type": "link",
+            "readOnly": true
+        },
+        "week3Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "audited": true,
+            "isCustom": true,
+            "default": 0,
+            "min": 0,
+            "max": 3
+        },
+        "week3ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "isCustom": true,
+            "audited": true,
+            "readOnly": true
+        },
+        "week3OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 10,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -100,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week3Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week3OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "totalScoreMedia": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "max": 10,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week1OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week2OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week1OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "datePractice1": {
+            "notNull": false,
+            "type": "date",
+            "after": "regDate",
+            "audited": true,
+            "isCustom": true
+        },
+        "datePractice2": {
+            "notNull": false,
+            "type": "date",
+            "after": "regDate",
+            "audited": true,
+            "isCustom": true
+        },
+        "totalScoreTests": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week4OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week4Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 10,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week4Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true,
+            "max": 15
+        },
+        "week5Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "isCustom": true,
+            "audited": true
+        },
+        "week5OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week5OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week5Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 10,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week5Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week5EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "halfExam": {
+            "notNull": false,
+            "type": "float",
+            "isCustom": true,
+            "readOnly": true,
+            "default": null,
+            "inlineEditDisabled": true,
+            "min": 0,
+            "max": 8
+        },
+        "halfExamGame": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "halfExamTheory": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": null,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week6OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 12,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week6Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week6ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week6Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaTeamWeek6": {
+            "type": "link"
+        },
+        "halfExamTryes": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 10,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9Activity": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9ActivityLecture": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9ActivityTeam": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "isCustom": true
+        },
+        "week7ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9ClassTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Comment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9EduTest1": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9EduTest2": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8EduTest3": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9EduTest3": {
+            "notNull": false,
+            "type": "float",
+            "default": null,
+            "min": null,
+            "max": 15,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9EduTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Games": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Knowledge": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Mulct": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": -20,
+            "max": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OnlineEvent": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 7,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OnlineVisit": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OptGame1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OptGame2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OptTeam1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OptTeam2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "isCustom": true,
+            "readOnly": true
+        },
+        "week9OptTotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9OptTotalScore1": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9OptTotalScore2": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OptVisit1": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "isCustom": true,
+            "audited": true
+        },
+        "week9OptVisit2": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week7OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9OrgScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Practicum": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Problems": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Seminar": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "audited": true,
+            "isCustom": true
+        },
+        "week7Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 12,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 12,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9Study": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 12,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week8TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week9TotalScore": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": null,
+            "max": 100,
+            "audited": true,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "week7Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week8Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week9Visit": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "week5EduTest3": {
+            "notNull": false,
+            "type": "float",
+            "max": 15,
+            "readOnly": true,
+            "isCustom": true
+        },
+        "additionallyPractice": {
+            "notNull": false,
+            "type": "float",
+            "audited": true,
+            "max": 5,
+            "min": 0,
+            "default": 0,
+            "isCustom": true
+        },
+        "shvaTeamWeek8": {
+            "type": "link"
+        },
+        "finalExamTheory": {
+            "notNull": false,
+            "type": "float",
+            "isCustom": true,
+            "max": 12,
+            "default": 0,
+            "min": 0,
+            "audited": true
+        },
+        "finalExamGame": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "audited": true,
+            "isCustom": true,
+            "max": 5
+        },
+        "finalExamComment": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "isCustom": true
+        },
+        "finalExamTryes": {
+            "notNull": false,
+            "type": "float",
+            "default": 0,
+            "min": 0,
+            "audited": true,
+            "isCustom": true
+        },
+        "finalExam": {
+            "notNull": false,
+            "type": "float",
+            "readOnly": true,
+            "isCustom": true,
+            "default": 0,
+            "min": 0
+        },
+        "week8HomeWork1": {
+            "notNull": false,
+            "type": "float",
+            "max": 5,
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaTeamWeek9": {
+            "type": "link"
+        },
+        "hasStateCertification": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "acceptAtmo": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "workFeedback": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 400,
+            "audited": true,
+            "tooltip": true,
+            "isCustom": true,
+            "displayRawText": true,
+            "default": ""
+        },
+        "campShift": {
+            "type": "multiEnum",
+            "storeArrayValues": true,
+            "default": [],
+            "audited": true,
+            "options": [
+                "Руза - 1 смена",
+                "Руза - 2 смена",
+                "Руза - 3 смена",
+                "Руза - 4 смена",
+                "Окунёвские зори - 1 смена",
+                "Окунёвские зори(Движение Первых) - 2 смена",
+                "Окунёвские зори(Движение Первых) - 3 смена",
+                "Окунёвские зори(Движение Первых) - 4 смена",
+                "Окунёвские зори - 5 смена",
+                "Время дела - 1 смена",
+                "Время дела - 2 смена",
+                "Уфа(ГСП) - 4 смена"
+            ],
+            "style": {
+                "Руза - 1 смена": null,
+                "Руза - 2 смена": null,
+                "Руза - 3 смена": null,
+                "Руза - 4 смена": null,
+                "Окунёвские зори - 1 смена": null,
+                "Окунёвские зори(Движение Первых) - 2 смена": null,
+                "Окунёвские зори(Движение Первых) - 3 смена": null,
+                "Окунёвские зори(Движение Первых) - 4 смена": null,
+                "Окунёвские зори - 5 смена": null,
+                "Время дела - 1 смена": null,
+                "Время дела - 2 смена": null,
+                "Уфа(ГСП) - 4 смена": null
+            },
+            "isCustom": true,
+            "allowCustomOptions": true
+        },
+        "headCounselor": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": false,
+            "layoutMassUpdateDisabled": false,
+            "layoutListDisabled": false,
+            "noLoad": false,
+            "importDisabled": false,
+            "exportDisabled": false,
+            "customizationDisabled": true,
+            "isCustom": true
+        },
+        "sHVA25Participants": {
+            "type": "linkOne",
+            "isCustom": true
+        },
+        "sHVA25Participants1": {
+            "type": "link"
+        }
+    },
+    "links": {
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "modifiedBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "assignedUser": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "teams": {
+            "type": "hasMany",
+            "entity": "Team",
+            "relationName": "entityTeam",
+            "layoutRelationshipsDisabled": true
+        },
+        "shvaTeam": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipants",
+            "entity": "ShvaTeam",
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaScroingMedalsDynamic": {
+            "type": "hasMany",
+            "relationName": "shvaScroingMedalDynamicShvaParticipantsDynamic",
+            "foreign": "shvaParticipantsesDynamic",
+            "entity": "ShvaScroingMedal",
+            "audited": false,
+            "isCustom": true
+        },
+        "shvaScroingMedalsStatic": {
+            "type": "hasMany",
+            "relationName": "shvaScroingMedalStaticShvaParticipantsStatic",
+            "foreign": "shvaParticipantsesStatic",
+            "entity": "ShvaScroingMedal",
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaTeamWeek1": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipantsesWeek1",
+            "entity": "ShvaTeam",
+            "audited": false,
+            "isCustom": true
+        },
+        "shvaTeamWeek3": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipantsesWeek3",
+            "entity": "ShvaTeam",
+            "audited": false,
+            "isCustom": true
+        },
+        "shvaTeamWeek6": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipantsesWeek6",
+            "entity": "ShvaTeam",
+            "audited": false,
+            "isCustom": true
+        },
+        "shvaTeamWeek8": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipantsesWeek8",
+            "entity": "ShvaTeam",
+            "audited": false,
+            "isCustom": true
+        },
+        "shvaTeamWeek9": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipantsesWeek9",
+            "entity": "ShvaTeam",
+            "audited": false,
+            "isCustom": true
+        },
+        "headCounselor": {
+            "type": "hasMany",
+            "relationName": "cCUserShvaParticipants",
+            "foreign": "cShvaParticipantses",
+            "entity": "User",
+            "audited": false,
+            "isCustom": true
+        },
+        "sHVA25Participants": {
+            "type": "hasOne",
+            "foreign": "shvaParticipants",
+            "entity": "CSHVA25Participants",
+            "isCustom": true
+        },
+        "sHVA25Participants1": {
+            "type": "belongsTo",
+            "foreign": "shvaParticipants1",
+            "entity": "CSHVA25Participants",
+            "isCustom": true
+        }
+    },
+    "collection": {
+        "orderBy": "excluded",
+        "order": "asc",
+        "textFilterFields": [
+            "nameBday",
+            "name",
+            "lastName",
+            "firstName",
+            "surName",
+            "badge",
+            "vkFirstName",
+            "vkLastName"
+        ],
+        "fullTextSearch": false,
+        "countDisabled": false
+    },
+    "indexes": {
+        "name": {
+            "columns": [
+                "name",
+                "deleted"
+            ]
+        },
+        "assignedUser": {
+            "columns": [
+                "assignedUserId",
+                "deleted"
+            ]
+        },
+        "createdAt": {
+            "columns": [
+                "createdAt"
+            ]
+        },
+        "createdAtId": {
+            "unique": true,
+            "columns": [
+                "createdAt",
+                "id"
+            ]
+        }
+    },
+    "optimisticConcurrencyControl": true
+}

@@ -1,0 +1,34 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "label": "Название"
+    },
+    {
+        "name": "lastUpdate"
+    },
+    {
+        "name": "disabled",
+        "label": "Выключена"
+    },
+    {
+        "name": "titleFemale",
+        "label": "Подпись для девушек"
+    },
+    {
+        "name": "titleMale",
+        "label": "Подпись для парней"
+    },
+    {
+        "name": "description",
+        "label": "Описание"
+    },
+    {
+        "name": "type",
+        "label": "Тип"
+    },
+    {
+        "name": "limit",
+        "label": "Лимит"
+    }
+]

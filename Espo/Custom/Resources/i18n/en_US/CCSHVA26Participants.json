@@ -1,0 +1,48 @@
+{
+    "fields": {
+        "tgAddress": "Ник в Telegram",
+        "fiodr": "ФИО ДР",
+        "test2": "Test2",
+        "isOpen": "Придёт на открытие",
+        "shvaTeamWeek4": "Н4-5 | ШВА Команда",
+        "test1": "Test1",
+        "week1Late": "Н1 | Занятие | Опоздание",
+        "week1Victory": "Н1 | Победа в мероприятии",
+        "comment": "Комментарий",
+        "week2Case": "Н2 | Занятие | Кейсариум",
+        "week3OptBlocks1": "Н3 | Факультатив 1 | Блоки",
+        "week3OptBlocks2": "Н3 | Факультатив 2 | Блоки",
+        "week4OptBlocks1": "Н4 | Факультатив 1 | Блоки",
+        "week4OptBlocks2": "Н4 | Факультатив 2 | Блоки",
+        "week5OptBlocks1": "Н5 | Факультатив 1 | Блоки",
+        "week5OptBlocks2": "Н5 | Факультатив 2 | Блоки",
+        "week6OptBlocks1": "Н6 | Факультатив 1 | Блоки",
+        "week6OptBlocks2": "Н6 | Факультатив 2 | Блоки",
+        "week7OptBlocks1": "Н7 | Факультатив 1 | Блоки",
+        "week7OptBlocks2": "Н7 | Факультатив 2 | Блоки",
+        "week8OptBlocks1": "Н8 | Факультатив 1 | Блоки",
+        "week8OptBlocks2": "Н8 | Факультатив 2 | Блоки",
+        "week9OptBlocks1": "Н9 | Факультатив 1 | Блоки",
+        "week9OptBlocks2": "Н9 | Факультатив 2 | Блоки",
+        "week2Victory": "Н2 | Победа в мероприятии",
+        "week4Case": "Н4 | Занятие | Кейсариум",
+        "halfExamNotebook": "Промежуточный экзамен | Конспект",
+        "week5Seminar": "Н5 | Занятие | Семинар",
+        "halfExamTheory": "Промежуточный экзамен | Теория",
+        "halfExamGame": "Промежуточный экзамен | Игротека (Практика)",
+        "halfExamGameTheory": "Промежуточный экзамен | Игротека (Теория)",
+        "shvaTeamWeek7": "Н6-7 | ШВА Команда",
+        "halfExam": "Промежуточный экзамен",
+        "finalExam": "Финальный экзамен",
+        "shvaTeamWeek9": "Н9 | ШВА Команда",
+        "finalExamNotebook": "Финальный экзамен | Конспект"
+    },
+    "links": {
+        "shvaTeamWeek4": "Н4-5 | ШВА Команда",
+        "shvaTeamWeek7": "Н6-7 | ШВА Команда",
+        "shvaTeamWeek9": "Н9 | ШВА Команда"
+    },
+    "labels": {
+        "Create CCSHVA26Participants": "Create ШВА26 Участник"
+    }
+}

@@ -1,0 +1,3 @@
+{
+    "beforeSaveCustomScript": "name = string\\concatenate(nameSur, \" \", nameFirst, \" \", nameLast);\nsum = sumLesson1 + sumLesson2 + sumLesson3;\nsumLesson1 = active1 + skills + win1 - penalty1;\nsumLesson2 = active2 + skills2 + win2 + add2 - penalty2;\nsumLesson3 = active3 + skills3 + win3 + add3 - penalty3;\ntracksRawNew = tracksRaw"
+}

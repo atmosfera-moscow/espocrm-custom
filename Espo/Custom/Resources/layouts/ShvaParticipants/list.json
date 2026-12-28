@@ -1,0 +1,125 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "label": "Бейдж ФИ"
+    },
+    {
+        "name": "lastName"
+    },
+    {
+        "name": "badge",
+        "label": "Бейдж"
+    },
+    {
+        "name": "excluded",
+        "align": "left",
+        "label": "Исключён",
+        "hidden": true
+    },
+    {
+        "name": "eduPlace"
+    },
+    {
+        "name": "phoneNumberFormatted",
+        "align": "left",
+        "label": "Номер телефона",
+        "hidden": true
+    },
+    {
+        "name": "totalScore",
+        "label": "Всего баллов"
+    },
+    {
+        "name": "eduFormat",
+        "label": "Формат обучения"
+    },
+    {
+        "name": "region",
+        "align": "left",
+        "label": "Регион",
+        "hidden": true
+    },
+    {
+        "name": "dateBirthDay",
+        "align": "left",
+        "label": "Дата рождения",
+        "hidden": true
+    },
+    {
+        "name": "exclutedReason",
+        "align": "left",
+        "label": "Причина исключения",
+        "hidden": true
+    },
+    {
+        "name": "campShift",
+        "notSortable": true
+    },
+    {
+        "name": "headCounselor",
+        "notSortable": true
+    },
+    {
+        "name": "workFeedback"
+    },
+    {
+        "name": "acceptAtmo"
+    },
+    {
+        "name": "week0Comment",
+        "align": "left",
+        "label": "Н0 | Открытие | Комментарий",
+        "hidden": true
+    },
+    {
+        "name": "week1Comment",
+        "align": "left",
+        "label": "Н1 | Занятие | Комментарий",
+        "hidden": true
+    },
+    {
+        "name": "week2Comment",
+        "align": "left",
+        "label": "Н2 | Занятие | Комментарий",
+        "hidden": true
+    },
+    {
+        "name": "week3Comment",
+        "align": "left",
+        "label": "Н3 | Занятие | Комментарий",
+        "hidden": true
+    },
+    {
+        "name": "week4Comment",
+        "align": "left",
+        "label": "Н4 | Занятие | Комментарий",
+        "hidden": true
+    },
+    {
+        "name": "week5Comment",
+        "align": "left",
+        "label": "Н5 | Занятие | Комментарий",
+        "hidden": true
+    },
+    {
+        "name": "week6Comment",
+        "align": "left",
+        "hidden": true
+    },
+    {
+        "name": "week7Comment",
+        "align": "left",
+        "hidden": true
+    },
+    {
+        "name": "week8Comment",
+        "align": "left",
+        "hidden": true
+    },
+    {
+        "name": "week9Comment",
+        "align": "left",
+        "hidden": true
+    }
+]

@@ -1,0 +1,3 @@
+{
+    "beforeSaveCustomScript": "if(shvaTeamTerm != null)\n{\n    name = string\\concatenate(shvaTeamTerm, \"н | \", shvaTeamFormat, \" | Команда \", shvaTeamNumber);\n}\ncountOfParticipant = array\\length(shvaParticipantsesWeek9Ids);\n\n// object = record\\attribute('ShvaTeam', $teamId, 'shvaParticipantsIds');\n    \n// countOfParticipant = array\\length(object);"
+}

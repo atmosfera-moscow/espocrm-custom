@@ -1,0 +1,29 @@
+{
+    "labels": {
+        "Create CShva25Team": "Создать ШВА25 Команда"
+    },
+    "fields": {
+        "shvaParticipants": "ШВА Участники",
+        "countOfParticipant": "Количество участников",
+        "shvaTeamFormat": "Формат обучения",
+        "shvaTeamNumber": "Номер команды",
+        "shvaTeamTerm": "Занятия",
+        "shvaParticipantsesWeek1": "Н1-3 | Участники",
+        "shvaParticipantsesWeek4": "Н4-6 | Участники",
+        "shvaParticipantsesWeek7": "Н7-8 | Участники",
+        "shvaParticipantsesWeek9": "Н9 | Участники"
+    },
+    "links": {
+        "shvaParticipants": "ШВА Участники",
+        "shvaParticipantsesWeek1": "Н1-3 | Участники",
+        "shvaParticipantsesWeek4": "Н4-6 | Участники",
+        "shvaParticipantsesWeek7": "Н7-8 | Участники",
+        "shvaParticipantsesWeek9": "Н9 | Участники"
+    },
+    "options": {
+        "shvaTeamFormat": {
+            "Онлайн": "Онлайн",
+            "Оффлайн": "Оффлайн"
+        }
+    }
+}

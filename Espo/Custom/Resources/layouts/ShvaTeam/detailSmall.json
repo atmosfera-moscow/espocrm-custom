@@ -1,0 +1,18 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                }
+            ],
+            [
+                {
+                    "name": "assignedUser"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": ""
+    }
+]

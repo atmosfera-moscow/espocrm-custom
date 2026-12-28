@@ -1,0 +1,10 @@
+[
+    {
+        "route": "/:controller/:id",
+        "method": "options"
+    },
+    {
+        "route": "/:controller",
+        "method": "options"
+    }
+]

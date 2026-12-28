@@ -1,0 +1,137 @@
+[
+    {
+        "name": ":assignedUser"
+    },
+    {
+        "name": "teams"
+    },
+    {
+        "name": "vkPM"
+    },
+    {
+        "name": "isEthical"
+    },
+    {
+        "name": "excluded"
+    },
+    {
+        "name": "exclutedReason"
+    },
+    {
+        "name": "isOpen"
+    },
+    {
+        "name": "week0Presence"
+    },
+    {
+        "name": "week1Visit"
+    },
+    {
+        "name": "week2Visit"
+    },
+    {
+        "name": "week2Late"
+    },
+    {
+        "name": "week3OptVisit1"
+    },
+    {
+        "name": "week3OptLate1"
+    },
+    {
+        "name": "week3OptVisit2"
+    },
+    {
+        "name": "week3OptLate2"
+    },
+    {
+        "name": "week3Visit"
+    },
+    {
+        "name": "week3Late"
+    },
+    {
+        "name": "week4OptVisit1"
+    },
+    {
+        "name": "week4OptLate1"
+    },
+    {
+        "name": "week4OptVisit2"
+    },
+    {
+        "name": "week4OptLate2"
+    },
+    {
+        "name": "week4Visit"
+    },
+    {
+        "name": "week4Late"
+    },
+    {
+        "name": "week5OptVisit1"
+    },
+    {
+        "name": "week5OptLate1"
+    },
+    {
+        "name": "week5OptVisit2"
+    },
+    {
+        "name": "week5OptLate2"
+    },
+    {
+        "name": "week5Visit"
+    },
+    {
+        "name": "week5Late"
+    },
+    {
+        "name": "week6OptVisit1"
+    },
+    {
+        "name": "week6OptVisit2"
+    },
+    {
+        "name": "week6Visit"
+    },
+    {
+        "name": "week6Late"
+    },
+    {
+        "name": "week7OptVisit1"
+    },
+    {
+        "name": "week7OptVisit2"
+    },
+    {
+        "name": "week7Visit"
+    },
+    {
+        "name": "week7Late"
+    },
+    {
+        "name": "week8OptVisit1"
+    },
+    {
+        "name": "week8OptVisit2"
+    },
+    {
+        "name": "week8Visit"
+    },
+    {
+        "name": "week8Late"
+    },
+    {
+        "name": "week9OptVisit1"
+    },
+    {
+        "name": "week9OptVisit2"
+    },
+    {
+        "name": "week9Visit"
+    },
+    {
+        "name": "week9Late"
+    }
+]

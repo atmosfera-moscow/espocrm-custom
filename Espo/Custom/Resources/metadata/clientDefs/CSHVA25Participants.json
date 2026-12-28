@@ -1,0 +1,72 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "iconClass": "fas fa-cross",
+    "kanbanViewMode": false,
+    "color": null,
+    "relationshipPanels": {
+        "shvaScroingMedalsDynamic": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaScroingMedalsStatic": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeam": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "leadingWho": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeamWeek1": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeamWeek4": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeamWeek7": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeamWeek9": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "headCounselor": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "parent": {
+            "layout": null
+        },
+        "shvaParticipants": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaParticipants1": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    },
+    "dynamicLogic": {
+        "fields": {
+            "leadingWasCalled": {
+                "readOnly": {
+                    "conditionGroup": [
+                        {
+                            "type": "isTrue",
+                            "attribute": "leadingOnContact"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,17 @@
+[
+    {
+        "name": "firstName"
+    },
+    {
+        "name": "lastName"
+    },
+    {
+        "name": "middleName"
+    },
+    {
+        "name": "dateOfBirth"
+    },
+    {
+        "name": "vk"
+    }
+]

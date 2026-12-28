@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create CShva25ScroingConfig": "Создать ШВА25 Рейтинг конфиг"
+    },
+    "fields": {
+        "key": "Key",
+        "value": "Value"
+    }
+}

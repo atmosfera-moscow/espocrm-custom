@@ -1,0 +1,1969 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "badge"
+                },
+                {
+                    "name": "eduFormat"
+                }
+            ],
+            [
+                {
+                    "name": "excluded"
+                },
+                {
+                    "name": "exclutedReason"
+                }
+            ],
+            [
+                {
+                    "name": "isEthical"
+                },
+                {
+                    "name": "hasStateCertification"
+                }
+            ],
+            [
+                {
+                    "name": "shvaTeam"
+                },
+                {
+                    "name": "assignedUser"
+                }
+            ],
+            [
+                {
+                    "name": "lastName"
+                },
+                {
+                    "name": "firstName"
+                },
+                {
+                    "name": "surName"
+                },
+                {
+                    "name": "vkSex"
+                }
+            ],
+            [
+                {
+                    "name": "dateBirthDay"
+                },
+                {
+                    "name": "nationality"
+                },
+                {
+                    "name": "region"
+                },
+                {
+                    "name": "eduPlace"
+                }
+            ],
+            [
+                {
+                    "name": "vkLink"
+                },
+                {
+                    "name": "vkPMFromGroup"
+                },
+                {
+                    "name": "phoneNumberFormatted"
+                }
+            ],
+            [
+                {
+                    "name": "feedback"
+                }
+            ],
+            [
+                {
+                    "name": "whyHere"
+                }
+            ],
+            [
+                {
+                    "name": "shvaScroingMedalsStatic"
+                }
+            ],
+            [
+                {
+                    "name": "shvaScroingMedalsDynamic"
+                }
+            ],
+            [
+                {
+                    "name": "message"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Информация",
+        "hidden": false,
+        "noteText": null,
+        "customLabel": "Общее"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "utm1"
+                },
+                {
+                    "name": "utm2"
+                },
+                {
+                    "name": "utm3"
+                }
+            ],
+            [
+                {
+                    "name": "utm"
+                }
+            ],
+            [
+                {
+                    "name": "regDate"
+                },
+                {
+                    "name": "regID"
+                }
+            ],
+            [
+                {
+                    "name": "whoInvite"
+                },
+                {
+                    "name": "previousShva"
+                }
+            ],
+            [
+                {
+                    "name": "vkFirstName"
+                },
+                {
+                    "name": "vkLastName"
+                },
+                {
+                    "name": "vkID"
+                },
+                {
+                    "name": "vkPM"
+                }
+            ],
+            [
+                {
+                    "name": "sHVA25Participants"
+                },
+                {
+                    "name": "sHVA25Participants1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "noteText": null,
+        "customLabel": "Маркетинг"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "campShift"
+                },
+                {
+                    "name": "headCounselor"
+                }
+            ],
+            [
+                {
+                    "name": "workFeedback"
+                }
+            ],
+            [
+                {
+                    "name": "acceptAtmo"
+                },
+                false,
+                false,
+                false
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Лето",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Летняя компания"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "totalScore"
+                }
+            ],
+            [
+                {
+                    "name": "totalScoreEdu"
+                },
+                {
+                    "name": "totalScoreOpt"
+                }
+            ],
+            [
+                {
+                    "name": "totalScoreProblems"
+                },
+                {
+                    "name": "totalScoreOrg"
+                }
+            ],
+            [
+                {
+                    "name": "totalScoreActivity"
+                },
+                {
+                    "name": "totalScoreGames"
+                }
+            ],
+            [
+                {
+                    "name": "totalScoreMulct"
+                },
+                {
+                    "name": "totalScoreTests"
+                }
+            ],
+            [
+                {
+                    "name": "totalScoreMedia"
+                }
+            ],
+            [
+                {
+                    "name": "totalScorePractice"
+                },
+                {
+                    "name": "additionallyPractice"
+                }
+            ],
+            [
+                {
+                    "name": "datePractice1"
+                },
+                {
+                    "name": "datePractice2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Статистика",
+        "hidden": false,
+        "customLabel": "Баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "finalExam"
+                },
+                {
+                    "name": "finalExamTryes"
+                }
+            ],
+            [
+                {
+                    "name": "finalExamGame"
+                },
+                {
+                    "name": "finalExamTheory"
+                }
+            ],
+            [
+                {
+                    "name": "finalExamComment"
+                }
+            ],
+            [
+                {
+                    "name": "halfExam"
+                },
+                {
+                    "name": "halfExamTryes"
+                }
+            ],
+            [
+                {
+                    "name": "halfExamGame"
+                },
+                {
+                    "name": "halfExamTheory"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "info",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Экзамены",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Экзамены"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "shvaTeamWeek1"
+                },
+                {
+                    "name": "shvaTeamWeek3"
+                }
+            ],
+            [
+                {
+                    "name": "shvaTeamWeek6"
+                },
+                {
+                    "name": "shvaTeamWeek8"
+                }
+            ],
+            [
+                {
+                    "name": "shvaTeamWeek9"
+                },
+                false
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "info",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Команды",
+        "hidden": false,
+        "customLabel": "Команды"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week0WillVisit"
+                },
+                {
+                    "name": "callingAnswer"
+                }
+            ],
+            [
+                {
+                    "name": "week0Comment"
+                }
+            ],
+            [
+                {
+                    "name": "week0Visit"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Открытие",
+        "hidden": false,
+        "customLabel": "Открытие"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week1TotalScore"
+                },
+                {
+                    "name": "week1OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week1EduTotalScore"
+                },
+                {
+                    "name": "week1ClassTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 1",
+        "hidden": false,
+        "customLabel": "Итоги Неделя 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week1Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week1Games"
+                },
+                {
+                    "name": "week1Study"
+                },
+                {
+                    "name": "week1Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week1Problems"
+                },
+                {
+                    "name": "week1Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week1Practicum"
+                },
+                {
+                    "name": "week1Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week1ActivityTeam"
+                },
+                {
+                    "name": "week1ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week1Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": "Неделя 1",
+        "hidden": false,
+        "customLabel": "Занятие 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week1OnlineVisit"
+                },
+                {
+                    "name": "week1OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week1EduTest1"
+                },
+                {
+                    "name": "week1EduTest2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": "Образовательная платформа",
+        "hidden": false,
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week2TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week2Mulct"
+                },
+                {
+                    "name": "week2OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week2EduTotalScore"
+                },
+                {
+                    "name": "week2ClassTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 2",
+        "hidden": false,
+        "noteText": null,
+        "customLabel": "Итоги Неделя 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week2Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week2Games"
+                },
+                {
+                    "name": "week2Study"
+                },
+                {
+                    "name": "week2Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week2Problems"
+                },
+                {
+                    "name": "week2Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week2Practicum"
+                },
+                {
+                    "name": "week2Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week2ActivityTeam"
+                },
+                {
+                    "name": "week2ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week2Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "customLabel": "Занятие 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week2OnlineVisit"
+                },
+                {
+                    "name": "week2OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week2EduTest1"
+                },
+                {
+                    "name": "week2EduTest2"
+                },
+                {
+                    "name": "week2EduTest3"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week3TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week3Mulct"
+                },
+                {
+                    "name": "week3OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week3EduTotalScore"
+                },
+                {
+                    "name": "week3ClassTotalScore"
+                },
+                {
+                    "name": "week3OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Неделя 3",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Итоги Неделя 3"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week3Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week3Games"
+                },
+                {
+                    "name": "week3Study"
+                },
+                {
+                    "name": "week3Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week3Problems"
+                },
+                {
+                    "name": "week3Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week3Practicum"
+                },
+                {
+                    "name": "week3Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week3ActivityTeam"
+                },
+                {
+                    "name": "week3ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week3Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Занятие 3"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week3OnlineVisit"
+                },
+                {
+                    "name": "week3OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week3OptVisit1"
+                },
+                {
+                    "name": "week3OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week3OptTeam1"
+                },
+                {
+                    "name": "week3OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Факультатив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week3OptVisit2"
+                },
+                {
+                    "name": "week3OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week3OptTeam2"
+                },
+                {
+                    "name": "week3OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Факультатив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week3EduTest1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week4TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week4Mulct"
+                },
+                {
+                    "name": "week4OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week4EduTotalScore"
+                },
+                {
+                    "name": "week4ClassTotalScore"
+                },
+                {
+                    "name": "week4OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Неделя 4",
+        "hidden": false,
+        "customLabel": "Итоги Неделя 4"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week4Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week4Games"
+                },
+                {
+                    "name": "week4Study"
+                },
+                {
+                    "name": "week4Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week4Problems"
+                },
+                {
+                    "name": "week4Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week4Practicum"
+                },
+                {
+                    "name": "week4Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week4ActivityTeam"
+                },
+                {
+                    "name": "week4ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week4Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "customLabel": "Занятие 4"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week4OnlineVisit"
+                },
+                {
+                    "name": "week4OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week4OptVisit1"
+                },
+                {
+                    "name": "week4OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week4OptTeam1"
+                },
+                {
+                    "name": "week4OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "customLabel": "Факультатив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week4OptVisit2"
+                },
+                {
+                    "name": "week4OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week4OptTeam2"
+                },
+                {
+                    "name": "week4OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "customLabel": "Факультатив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week4EduTest1"
+                },
+                {
+                    "name": "week4EduTest2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week5TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week5Mulct"
+                },
+                {
+                    "name": "week5OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week5EduTotalScore"
+                },
+                {
+                    "name": "week5ClassTotalScore"
+                },
+                {
+                    "name": "week5OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 5",
+        "hidden": false,
+        "customLabel": "Итоги Неделя 5"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week5Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week5Games"
+                },
+                {
+                    "name": "week5Study"
+                },
+                {
+                    "name": "week5Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week5Problems"
+                },
+                {
+                    "name": "week5Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week5Practicum"
+                },
+                {
+                    "name": "week5Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week5ActivityTeam"
+                },
+                {
+                    "name": "week5ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week5Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Занятие 5"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week5OnlineVisit"
+                },
+                {
+                    "name": "week5OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week5OptVisit1"
+                },
+                {
+                    "name": "week5OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week5OptTeam1"
+                },
+                {
+                    "name": "week5OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Факультатив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week5OptVisit2"
+                },
+                {
+                    "name": "week5OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week5OptTeam2"
+                },
+                {
+                    "name": "week5OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Факультатив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week5EduTest1"
+                },
+                {
+                    "name": "week5EduTest2"
+                },
+                {
+                    "name": "week5EduTest3"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week6TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week6Mulct"
+                },
+                {
+                    "name": "week6OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week6EduTotalScore"
+                },
+                {
+                    "name": "week6ClassTotalScore"
+                },
+                {
+                    "name": "week6OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 6",
+        "hidden": false,
+        "customLabel": "Итоги Неделя 6"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week6Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week6Games"
+                },
+                {
+                    "name": "week6Study"
+                },
+                {
+                    "name": "week6Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week6Problems"
+                },
+                {
+                    "name": "week6Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week6Practicum"
+                },
+                {
+                    "name": "week6Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week6ActivityTeam"
+                },
+                {
+                    "name": "week6ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week6Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Занятие 6"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week6OnlineVisit"
+                },
+                {
+                    "name": "week6OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week6OptVisit1"
+                },
+                {
+                    "name": "week6OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week6OptTeam1"
+                },
+                {
+                    "name": "week6OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Факультатив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week6OptVisit2"
+                },
+                {
+                    "name": "week6OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week6OptTeam2"
+                },
+                {
+                    "name": "week6OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Факультатив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week6EduTest1"
+                },
+                {
+                    "name": "week6EduTest2"
+                },
+                {
+                    "name": "week6EduTest3"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week7TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week7Mulct"
+                },
+                {
+                    "name": "week7OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week7EduTotalScore"
+                },
+                {
+                    "name": "week7ClassTotalScore"
+                },
+                {
+                    "name": "week7OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 7",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Итоги Неделя 7"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week7Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week7Games"
+                },
+                {
+                    "name": "week7Study"
+                },
+                {
+                    "name": "week7Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week7Problems"
+                },
+                {
+                    "name": "week7Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week7Practicum"
+                },
+                {
+                    "name": "week7Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week7ActivityTeam"
+                },
+                {
+                    "name": "week7ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week7Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Занятие 7"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week7OnlineVisit"
+                },
+                {
+                    "name": "week7OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week7OptVisit1"
+                },
+                {
+                    "name": "week7OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week7OptTeam1"
+                },
+                {
+                    "name": "week7OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Факутальтив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week7OptVisit2"
+                },
+                {
+                    "name": "week7OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week7OptTeam2"
+                },
+                {
+                    "name": "week7OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Факутальтив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week7EduTest1"
+                },
+                {
+                    "name": "week7EduTest2"
+                },
+                {
+                    "name": "week7EduTest3"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week8TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week8Mulct"
+                },
+                {
+                    "name": "week8OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week8EduTotalScore"
+                },
+                {
+                    "name": "week8ClassTotalScore"
+                },
+                {
+                    "name": "week8OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 8",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Итоги Неделя 8"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week8Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week8Games"
+                },
+                {
+                    "name": "week8Study"
+                },
+                {
+                    "name": "week8Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week8Problems"
+                },
+                {
+                    "name": "week8Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week8Practicum"
+                },
+                {
+                    "name": "week8Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week8ActivityTeam"
+                },
+                {
+                    "name": "week8ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week8HomeWork1"
+                },
+                false
+            ],
+            [
+                {
+                    "name": "week8Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Занятие 8"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week8OnlineVisit"
+                },
+                {
+                    "name": "week8OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week8OptVisit1"
+                },
+                {
+                    "name": "week8OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week8OptTeam1"
+                },
+                {
+                    "name": "week8OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Факутальтив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week8OptVisit2"
+                },
+                {
+                    "name": "week8OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week8OptTeam2"
+                },
+                {
+                    "name": "week8OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Факутальтив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week8EduTest1"
+                },
+                {
+                    "name": "week8EduTest2"
+                },
+                {
+                    "name": "week8EduTest3"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Образовательная платформа"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week9TotalScore"
+                }
+            ],
+            [
+                {
+                    "name": "week9Mulct"
+                },
+                {
+                    "name": "week9OrgScore"
+                }
+            ],
+            [
+                {
+                    "name": "week9EduTotalScore"
+                },
+                {
+                    "name": "week9ClassTotalScore"
+                },
+                {
+                    "name": "week9OptTotalScore"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Неделя 9",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Итоги Неделя 9"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week9Visit"
+                }
+            ],
+            [
+                {
+                    "name": "week9Games"
+                },
+                {
+                    "name": "week9Study"
+                },
+                {
+                    "name": "week9Activity"
+                }
+            ],
+            [
+                {
+                    "name": "week9Problems"
+                },
+                {
+                    "name": "week9Knowledge"
+                }
+            ],
+            [
+                {
+                    "name": "week9Practicum"
+                },
+                {
+                    "name": "week9Seminar"
+                }
+            ],
+            [
+                {
+                    "name": "week9ActivityTeam"
+                },
+                {
+                    "name": "week9ActivityLecture"
+                }
+            ],
+            [
+                {
+                    "name": "week9Comment"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Занятие 9"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week9OnlineVisit"
+                },
+                {
+                    "name": "week9OnlineEvent"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Дополнительные баллы"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week9OptVisit1"
+                },
+                {
+                    "name": "week9OptTotalScore1"
+                }
+            ],
+            [
+                {
+                    "name": "week9OptTeam1"
+                },
+                {
+                    "name": "week9OptGame1"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Факутальтив 1"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week9OptVisit2"
+                },
+                {
+                    "name": "week9OptTotalScore2"
+                }
+            ],
+            [
+                {
+                    "name": "week9OptTeam2"
+                },
+                {
+                    "name": "week9OptGame2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Факутальтив 2"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "week9EduTest1"
+                },
+                {
+                    "name": "week9EduTest2"
+                },
+                {
+                    "name": "week9EduTest3"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "warning",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "tabLabel": null,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Образовательная платформа"
+    }
+]

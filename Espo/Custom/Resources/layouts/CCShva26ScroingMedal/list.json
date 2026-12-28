@@ -1,0 +1,24 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "lastUpdate"
+    },
+    {
+        "name": "disabled"
+    },
+    {
+        "name": "titleFemale"
+    },
+    {
+        "name": "titleMale"
+    },
+    {
+        "name": "description"
+    },
+    {
+        "name": "type"
+    }
+]

@@ -1,0 +1,212 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": false,
+            "pattern": "$noBadCharacters",
+            "options": []
+        },
+        "description": {
+            "type": "text",
+            "required": true,
+            "rows": 1,
+            "maxLength": 150
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "modifiedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "modifiedBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "assignedUser": {
+            "type": "link",
+            "required": false,
+            "view": "views/fields/assigned-user"
+        },
+        "teams": {
+            "type": "linkMultiple",
+            "view": "views/fields/teams"
+        },
+        "titleMale": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 150,
+            "copyToClipboard": true,
+            "audited": true,
+            "options": [],
+            "isCustom": true
+        },
+        "titleFemale": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 150,
+            "options": [],
+            "copyToClipboard": true,
+            "audited": true,
+            "isCustom": true
+        },
+        "limit": {
+            "type": "int",
+            "disableFormatting": true,
+            "audited": true,
+            "isCustom": true
+        },
+        "type": {
+            "type": "enum",
+            "required": true,
+            "options": [
+                "static",
+                "dynamic"
+            ],
+            "style": {
+                "static": null,
+                "dynamic": null
+            },
+            "default": "static",
+            "audited": true,
+            "isCustom": true
+        },
+        "thresholdOffline": {
+            "notNull": false,
+            "type": "float",
+            "isCustom": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true
+        },
+        "thresholdOnline": {
+            "notNull": false,
+            "type": "float",
+            "isCustom": true,
+            "readOnly": true,
+            "readOnlyAfterCreate": true,
+            "inlineEditDisabled": true
+        },
+        "disabled": {
+            "notNull": true,
+            "type": "bool",
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaParticipantsesDynamic": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": false,
+            "layoutMassUpdateDisabled": false,
+            "layoutListDisabled": false,
+            "noLoad": false,
+            "importDisabled": false,
+            "exportDisabled": false,
+            "customizationDisabled": false,
+            "isCustom": true
+        },
+        "shvaParticipantsesStatic": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": false,
+            "layoutMassUpdateDisabled": false,
+            "layoutListDisabled": false,
+            "noLoad": false,
+            "importDisabled": false,
+            "exportDisabled": false,
+            "customizationDisabled": false,
+            "isCustom": true
+        },
+        "iconSvg": {
+            "type": "wysiwyg",
+            "required": true,
+            "useIframe": true,
+            "audited": true,
+            "isCustom": true
+        },
+        "lastUpdate": {
+            "notNull": false,
+            "type": "datetime",
+            "inlineEditDisabled": true,
+            "minuteStep": 30,
+            "isCustom": true
+        }
+    },
+    "links": {
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "modifiedBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "assignedUser": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "teams": {
+            "type": "hasMany",
+            "entity": "Team",
+            "relationName": "entityTeam",
+            "layoutRelationshipsDisabled": true
+        },
+        "shvaParticipantsesDynamic": {
+            "type": "hasMany",
+            "relationName": "shvaScroingMedalDynamicShvaParticipantsDynamic",
+            "foreign": "shvaScroingMedalsDynamic",
+            "entity": "ShvaParticipants",
+            "audited": true,
+            "isCustom": true
+        },
+        "shvaParticipantsesStatic": {
+            "type": "hasMany",
+            "relationName": "shvaScroingMedalStaticShvaParticipantsStatic",
+            "foreign": "shvaScroingMedalsStatic",
+            "entity": "ShvaParticipants",
+            "audited": true,
+            "isCustom": true
+        }
+    },
+    "collection": {
+        "orderBy": "createdAt",
+        "order": "desc",
+        "textFilterFields": [
+            "name"
+        ],
+        "fullTextSearch": false,
+        "countDisabled": false
+    },
+    "indexes": {
+        "name": {
+            "columns": [
+                "name",
+                "deleted"
+            ]
+        },
+        "assignedUser": {
+            "columns": [
+                "assignedUserId",
+                "deleted"
+            ]
+        },
+        "createdAt": {
+            "columns": [
+                "createdAt"
+            ]
+        },
+        "createdAtId": {
+            "unique": true,
+            "columns": [
+                "createdAt",
+                "id"
+            ]
+        }
+    },
+    "optimisticConcurrencyControl": false
+}

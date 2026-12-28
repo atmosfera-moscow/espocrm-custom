@@ -1,0 +1,129 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                }
+            ],
+            [
+                {
+                    "name": "phoneNumberFormatted"
+                }
+            ],
+            [
+                {
+                    "name": "vkPM"
+                },
+                {
+                    "name": "vkPMFromGroup"
+                }
+            ],
+            [
+                {
+                    "name": "isEthical"
+                },
+                {
+                    "name": "hasStateCertification"
+                }
+            ],
+            [
+                {
+                    "name": "excluded"
+                },
+                {
+                    "name": "exclutedReason"
+                }
+            ],
+            [
+                {
+                    "name": "shvaTeam"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "default",
+        "tabBreak": true,
+        "tabLabel": "Личная информация",
+        "hidden": false,
+        "noteText": null,
+        "label": ""
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "finalExamTryes"
+                }
+            ],
+            [
+                {
+                    "name": "finalExamGame"
+                },
+                {
+                    "name": "finalExamTheory"
+                }
+            ],
+            [
+                {
+                    "name": "finalExamComment"
+                }
+            ],
+            [
+                {
+                    "name": "halfExamTryes"
+                }
+            ],
+            [
+                {
+                    "name": "halfExamGame"
+                },
+                {
+                    "name": "halfExamTheory"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "info",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Экзамен",
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Экзамен"
+    },
+    {
+        "rows": [
+            [
+                {
+                    "name": "totalScoreMedia"
+                }
+            ],
+            [
+                {
+                    "name": "totalScorePractice"
+                },
+                {
+                    "name": "additionallyPractice"
+                }
+            ],
+            [
+                {
+                    "name": "datePractice1"
+                },
+                {
+                    "name": "datePractice2"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": true,
+        "tabLabel": "Доп. баллы",
+        "hidden": false,
+        "noteText": null,
+        "customLabel": "Доп. баллы"
+    }
+]

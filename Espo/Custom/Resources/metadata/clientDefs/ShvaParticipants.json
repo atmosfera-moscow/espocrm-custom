@@ -1,0 +1,94 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "color": null,
+    "iconClass": "fas fa-user-graduate",
+    "kanbanViewMode": false,
+    "relationshipPanels": {
+        "shvaTeam": {
+            "layout": null
+        },
+        "shvaScroingMedalsDynamic": {
+            "layout": null
+        },
+        "shvaScroingMedalsStatic": {
+            "layout": null
+        },
+        "shvaTeamWeek1": {
+            "layout": null
+        },
+        "shvaTeamWeek3": {
+            "layout": null
+        },
+        "shvaTeamWeek6": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeamWeek8": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "shvaTeamWeek9": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "headCounselor": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "sHVA25Participants": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "sHVA25Participants1": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    },
+    "dynamicLogic": {
+        "fields": {
+            "shvaTeam": {
+                "readOnly": {
+                    "conditionGroup": [
+                        {
+                            "type": "contains",
+                            "attribute": "$user.teamsIds",
+                            "data": {
+                                "field": "teams",
+                                "values": {
+                                    "linkName": "ШВА Кураторы",
+                                    "linkId": "65ca79536ecaac424"
+                                }
+                            },
+                            "value": "65ca79536ecaac424"
+                        }
+                    ]
+                },
+                "visible": null
+            },
+            "exclutedReason": {
+                "readOnly": null
+            },
+            "assignedUser": {
+                "readOnly": {
+                    "conditionGroup": [
+                        {
+                            "type": "contains",
+                            "attribute": "$user.teamsIds",
+                            "data": {
+                                "field": "teams",
+                                "values": {
+                                    "linkName": "ШВА Кураторы",
+                                    "linkId": "65ca79536ecaac424"
+                                }
+                            },
+                            "value": "65ca79536ecaac424"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

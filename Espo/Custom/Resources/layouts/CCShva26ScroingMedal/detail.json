@@ -1,0 +1,73 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "description"
+                }
+            ],
+            [
+                {
+                    "name": "limit"
+                },
+                {
+                    "name": "disabled"
+                },
+                {
+                    "name": "type"
+                }
+            ],
+            [
+                {
+                    "name": "titleFemale"
+                },
+                {
+                    "name": "titleMale"
+                }
+            ],
+            [
+                {
+                    "name": "lastUpdate"
+                }
+            ],
+            [
+                {
+                    "name": "thresholdOnline"
+                },
+                {
+                    "name": "thresholdOffline"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesStatic"
+                }
+            ],
+            [
+                {
+                    "name": "shvaParticipantsesDynamic"
+                }
+            ],
+            [
+                {
+                    "name": "iconSvg"
+                }
+            ],
+            [
+                {
+                    "name": "testText"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "success",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "noteText": null,
+        "customLabel": "Обзор"
+    }
+]

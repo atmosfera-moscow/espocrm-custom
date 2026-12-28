@@ -1,0 +1,30 @@
+{
+    "labels": {
+        "Create ShvaScroingMedal": "Создать ШВА24 Рейтинг медаль"
+    },
+    "fields": {
+        "titleMale": "Подпись для парней",
+        "titleFemale": "Подпись для девушек",
+        "limit": "Лимит",
+        "type": "Тип",
+        "thresholdOffline": "Срез оффлайн",
+        "thresholdOnline": "Срез онлайн",
+        "disabled": "Выключена",
+        "shvaParticipantsesDynamic": "ШВА Участники dynamic",
+        "shvaParticipantsesStatic": "ШВА Участники static",
+        "iconSvg": "Иконка svg",
+        "lastUpdate": "Последнее обновление"
+    },
+    "options": {
+        "type": {
+            "Динамический": "Динамический",
+            "Статический": "Статический",
+            "static": "static",
+            "dynamic": "dynamic"
+        }
+    },
+    "links": {
+        "shvaParticipantsesDynamic": "ШВА Участники dynamic",
+        "shvaParticipantsesStatic": "ШВА Участники static"
+    }
+}

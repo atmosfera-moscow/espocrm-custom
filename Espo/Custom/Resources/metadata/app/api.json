@@ -1,0 +1,5 @@
+{
+  "globalMiddlewareClassNameList": [
+      "Espo\\Tools\\Api\\Cors\\Middleware"
+  ]
+}

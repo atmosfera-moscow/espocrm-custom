@@ -1,0 +1,21 @@
+[
+    {
+        "name": "orgSurname",
+        "link": true,
+        "align": "left",
+        "label": "Фамилия"
+    },
+    {
+        "name": "orgName",
+        "align": "left",
+        "label": "Имя"
+    },
+    {
+        "name": "orgPatronymic",
+        "label": "Отчество"
+    },
+    {
+        "name": "orgBirthday",
+        "label": "Дата рождения"
+    }
+]

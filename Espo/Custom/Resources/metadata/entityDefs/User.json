@@ -1,0 +1,67 @@
+{
+    "fields": {
+        "vkID": {
+            "type": "int",
+            "disableFormatting": true,
+            "isCustom": true
+        },
+        "cShvaParticipantses": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": true,
+            "layoutMassUpdateDisabled": true,
+            "layoutListDisabled": true,
+            "noLoad": true,
+            "importDisabled": true,
+            "exportDisabled": true,
+            "customizationDisabled": true,
+            "isCustom": true
+        },
+        "cSHVA25Participantses": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": false,
+            "layoutMassUpdateDisabled": false,
+            "layoutListDisabled": false,
+            "noLoad": false,
+            "importDisabled": false,
+            "exportDisabled": false,
+            "customizationDisabled": false,
+            "isCustom": true
+        },
+        "cCsHVA25Participantses": {
+            "type": "linkMultiple",
+            "layoutDetailDisabled": true,
+            "layoutMassUpdateDisabled": true,
+            "layoutListDisabled": true,
+            "noLoad": true,
+            "importDisabled": true,
+            "exportDisabled": true,
+            "customizationDisabled": false,
+            "isCustom": true
+        }
+    },
+    "links": {
+        "cShvaParticipantses": {
+            "type": "hasMany",
+            "relationName": "cCUserShvaParticipants",
+            "foreign": "headCounselor",
+            "entity": "ShvaParticipants",
+            "audited": false,
+            "isCustom": true
+        },
+        "cSHVA25Participantses": {
+            "type": "hasMany",
+            "foreign": "leadingWho",
+            "entity": "CSHVA25Participants",
+            "audited": false,
+            "isCustom": true
+        },
+        "cCsHVA25Participantses": {
+            "type": "hasMany",
+            "relationName": "cCsHVA25ParticipantsUser",
+            "foreign": "headCounselor",
+            "entity": "CSHVA25Participants",
+            "audited": false,
+            "isCustom": true
+        }
+    }
+}

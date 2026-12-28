@@ -1,0 +1,16 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "align": "left",
+        "label": "Название"
+    },
+    {
+        "name": "shvaTeamNumber",
+        "label": "Номер команды"
+    },
+    {
+        "name": "shvaTeamFormat",
+        "label": "Формат обучения"
+    }
+]
